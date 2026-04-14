@@ -1,0 +1,24 @@
+# 1. Secret Keys (Blocks .env anywhere in the project)
+.env
+**/.env
+
+# 2. Node Modules (Blocks them everywhere)
+node_modules/
+
+# 3. Python Virtual Environments
+.venv/
+ai-engine/venv/
+__pycache__/
+
+# 4. Massive AI Datasets & Logs (DO NOT UPLOAD)
+ai-engine/filtered_dataset/
+ai-engine/keypoints_dataset/
+ai-engine/Logs/
+
+# 5. Heavy Numpy Arrays
+*.npy
+
+# 6. OS Generated Files
+.DS_Store
+Thumbs.db
+livekit links.txt
